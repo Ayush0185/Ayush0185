@@ -74,6 +74,10 @@
 </div>
 <br/>
 
+---
+
+### 📊 Contribution Snake
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayush0185/Ayush0185/output/github-contribution-grid-snake-dark.svg" />
@@ -81,7 +85,19 @@
     <img alt="github-snake" src="https://raw.githubusercontent.com/Ayush0185/Ayush0185/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
+
 ---
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kumar--ayush">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ayushkumarkatharua1234@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1f6feb,100:58a6ff&height=100&section=footer&animation=twinkling" width="100%" />
+</p>
 
 <div align="center">
   <sub>Thanks for stopping by! Feel free to check out my pinned repositories or reach out.</sub>
