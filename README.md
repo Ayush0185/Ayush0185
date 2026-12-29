@@ -19,7 +19,7 @@
   <a href="https://Ayush0185.github.io">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:ayushkumarkatharua1234@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -42,7 +42,7 @@
 | Project | What It Does | Core Stack |
 | :--- | :--- | :--- |
 | **[Medibot](https://github.com/Ayush0185/Medibot)** *(Private)* | AI-powered medical voice assistant that analyzes medical images, understands voice input, and responds with voice output. | `Python` `Gradio` `Computer Vision` `Voice AI` |
-| **[ayush_Ai](https://github.com/Ayush0185/ayush_Ai)** | Python-based AI project repository. *(Add a 1-line description of what it does here!)* | `Python` |
+| **[ayush_Ai](https://github.com/Ayush0185/ayush_Ai)** | Python-based AI project repository. *A small retrieval-augmented chatbot for medical questions. Create_memory_for_llm.py ingests PDFs from data/, splits them into chunks, embeds them with a HuggingFace model and saves a FAISS vector store. connect_memory_with_llm.py loads that store and answers terminal queries through a Groq LLM with a LangSmith prompt. medibot.py is the Streamlit chat UI that loads the same store, retrieves three chunks per prompt, and returns an answer while keeping conversation history in session state.* | `Python` |
 
 ---
 
