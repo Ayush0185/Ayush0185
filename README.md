@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:06b6d4&height=200&section=header&text=Ayush%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer&descAlignY=58&descSize=22&animation=fadeIn" alt="Ayush Kumar Banner" />
+<h1>Hi, I'm Ayush Kumar 👋</h1>
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/Ayush0185">
