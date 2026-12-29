@@ -1,114 +1,72 @@
-# 💫 Hi 👋, I'm Ayush kumar
-**A passionate Machine learning Engineer from India
-Email Me 👉 ✉️ **ayushkumarkatharua1234@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+<div align="center">
+  <img src="assets/hero-banner.png" alt="Ayush Kumar - AI & ML Engineer" width="100%" />
 
-- 🔭 **I’m currently working on:** Machine Learning Projects / AI  ModelS
-- 🌱 **I’m currently learning:** Deep Learning, NLP, MLOps
-- 👯 **I’m looking to collaborate on:** ML / AI based projects
-- 🤔 **I’m looking for help with:** Advanced ML and Deployment
-- 💬 **Ask me about:** Python, Machine Learning, Data Science
-- 📫 **How to reach me:** ayushkumarkatharua1234@gmail.com
-- 😄 **Pronouns:** AYUSH
-- ⚡ **Fun fact:** I love solving real-world problems using AI
+  <h1>Hi, I'm Ayush Kumar 👋</h1>
+  <a href="https://github.com/Ayush0185">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+%26+ML+Engineer;Building+Intelligent+RAG+Systems+%26+LangGraph+Agents;Full-Stack+ML+Applications+with+Python+%26+PyTorch" alt="Typing SVG" />
+  </a>
 
-## 🚀 Tech Stack
+  <p>
+    <a href="https://linkedin.com/in/kumar--ayush">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/Ayush0185">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+      <a href="https://Ayush0185.github.io">
+      <img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    </a>
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=Ayush0185&style=flat&color=0e75b6" alt="Profile Views" />
+  </p>
+</div>
 
-### 💻 Languages
-<p align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
+## 🚀 Featured Projects
 
-</p>
+| Project | Description | Core Stack |
+| :--- | :--- | :--- |
+| **[DeepReader_AI](https://github.com/Ayush0185/DeepReader_AI)** | Hybrid RAG document ingestion & retrieval engine with PDF parsing, smart chunking, and vector search. | `Python` `ChromaDB` `RAG` |
+| **[RAG_project](https://github.com/Ayush0185/RAG_project)** | Agentic RAG chatbot powered by a LangGraph StateGraph and tool-calling backend. | `LangGraph` `Python` `LLMs` |
+| **[public_ML_web_app](https://github.com/Ayush0185/public_ML_web_app)** | End-to-end machine learning web application built for interactive model inference. | `Python` `Scikit-Learn` `Web` |
 
-### 🤖 AI/ML
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-<p align="center">
+## 🛠️ Tech Stack
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,react,nodejs,mongodb,mysql,git&theme=dark" alt="Tech Stack" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/LangGraph-161B22?style=flat&logo=langchain&logoColor=2DD4BF" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/ChromaDB-161B22?style=flat&logo=databricks&logoColor=FF6F61" alt="ChromaDB" />
+</div>
 
-<br>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge"/>
-
-</p>
-
-### ⚙️ Tools
+## 📊 GitHub Stats
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-
-</p>
-
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush0185&theme=tokyo-night&hide_border=true" />
-
-# 🐍 Contribution Snake (Live Animation)
-
-![snake dark](https://raw.githubusercontent.com/Ayush0185/Ayush0185/output/github-contribution-grid-snake-dark.svg)
-
-
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ayush0185&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush0185&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
+  <img src="https://streak-stats.demolab.com?user=Ayush0185&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ayush0185&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayush0185&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
 </p>
-
-
-
-# 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/Ayush0185">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/ayush-kumar-8356a4376?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto: ayushkumarkatharua1234@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
+  <img src="https://raw.githubusercontent.com/Ayush0185/Ayush0185/output/snake-dark.svg" alt="Contribution Snake" width="100%" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kumar--ayush">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ayushkumarkatharua1234@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1f6feb,100:58a6ff&height=100&section=footer&animation=twinkling" width="100%" />
+</p>
