@@ -1,8 +1,12 @@
 <div align="center">
 
-<!-- Header -->
-<h1>Hi, I'm Ayush Kumar 👋</h1>
-<h3>AI &amp; ML Engineer · Building Intelligent RAG Systems &amp; LangGraph Agents</h3>
+<!-- Animated Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:06b6d4&height=200&section=header&text=Ayush%20Kumar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20ML%20Engineer&descAlignY=58&descSize=22&animation=fadeIn" alt="Ayush Kumar Banner" />
+
+<!-- Animated Typing Subtitle -->
+<a href="https://github.com/Ayush0185">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Intelligent+RAG+Systems;Crafting+LangGraph+AI+Agents;Exploring+LLMs+%26+Computer+Vision" alt="Typing SVG" />
+</a>
 
 <!-- Social & Profile Badges -->
 <p>
